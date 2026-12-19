@@ -7,3 +7,5 @@ Operational electronic college timetable display system, with tabular data proce
 **Status / Статус:** Operational / Работает.
 
 Source code is not published here. / Исходный код не публикуется.
+
+**[Открыть действующий сайт / Live website](https://skp-rasp.ru/site)**
