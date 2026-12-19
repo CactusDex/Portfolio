@@ -1,19 +1,17 @@
 # CactusDex / Портфолио
 
-Основная актуальная русская версия: **[README.md](README.md)**.
+[Полная версия портфолио](README.md) · [English](README.en.md)
 
-[English](README.en.md) · [Профиль](https://github.com/CactusDex)
+## Реализованные продукты
 
-## Действующие проекты
+[SKP Schedule](cases/schedule.md) · [PROJECT EVENT AGENCY](cases/project-event-agency.md) · [Safe C: Cleaner](cases/safe-c-cleaner.md)
 
-- **[SKP Schedule](cases/schedule.md)** — [электронное расписание](https://skp-rasp.ru/site).
-- **[PROJECT EVENT AGENCY](cases/project-event-agency.md)** — [сайт мероприятий](https://projecteventagency.ru/).
-- **[Safe C: Cleaner](cases/safe-c-cleaner.md)** — [Windows-приложение](https://github.com/CactusDex/Safe-C-Cleaner/releases/tag/v0.6.0).
+## Разработка и исследования
 
-## Остальные кейсы
+[PROJECT CONTROL](cases/project-control.md) · [SatGeoTracker](cases/satgeotracker.md)
 
-- **[PROJECT CONTROL](cases/project-control.md)** — разрабатываемая административная система.
-- **[SatGeoTracker](cases/satgeotracker.md)** — исследовательский 3D-трекер спутников.
-- **[DSharffVPN](cases/dsharff.md)** — ранее действовавший, ныне закрытый сервис.
+## Ранее действовавший сервис
 
-[Услуги](SERVICES.md) · [Технологии](TECHNOLOGIES.md) · [Конфиденциальность](DISCLOSURE.md)
+[DSharffVPN](cases/dsharff.md)
+
+[Технологии](TECHNOLOGIES.md) · [Услуги](SERVICES.md)
