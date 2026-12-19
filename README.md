@@ -1,18 +1,42 @@
-# CACTUSDEX / SELECTED WORK
+# CactusDex / Портфолио
 
-[Русская версия](README.ru.md)
+**Реальные программные продукты, инженерные решения и опыт разработки.**
 
-Selected commercial, research and independent software projects. Private source code is not published here.
+**Русский** · [English](README.en.md) · [Главная страница профиля](https://github.com/CactusDex)
 
-| Project | Area |
-|---|---|
-| [PROJECT EVENT AGENCY](cases/project-event-agency.md) · [Сайт / Live](https://projecteventagency.ru/) | Commercial web / Коммерческий веб |
-| [PROJECT CONTROL](cases/project-control.md) | Internal systems / Административные системы |
-| [Safe C: Cleaner](cases/safe-c-cleaner.md) | Windows desktop |
-| [SatGeoTracker](cases/satgeotracker.md) | Scientific visualization / Визуализация |
-| [DSharffVPN](cases/dsharff.md) | Discontinued VPN service / Закрытый VPN-сервис |
-| [SKP Schedule](cases/schedule.md) · [Сайт / Live](https://skp-rasp.ru/site) | Operational timetable system / Действующая система расписания |
+Здесь собраны задачи, технические решения, личный вклад и подтверждаемые результаты. Публичный кейс не означает открытый доступ к исходному коду.
 
-[Services / Услуги](SERVICES.md) · [Technologies / Технологии](TECHNOLOGIES.md) · [Confidentiality](DISCLOSURE.md)
+## 01 / Работающие продукты
 
-[GitHub profile](https://github.com/CactusDex)
+| Проект | Задача и решение | Демонстрация |
+|---|---|---|
+| **[SKP Schedule — электронное расписание](cases/schedule.md)** | Excel → структурированные данные → веб-расписание и стенд | **[Работающий сайт](https://skp-rasp.ru/site)** |
+| **[PROJECT EVENT AGENCY](cases/project-event-agency.md)** | Публичный сайт организатора мероприятий, инфраструктура и контролируемые релизы | **[Работающий сайт](https://projecteventagency.ru/)** |
+| **[Safe C: Cleaner](cases/safe-c-cleaner.md)** | Windows-утилита анализа диска и управляемой очистки | **[Релиз v0.6.0](https://github.com/CactusDex/Safe-C-Cleaner/releases/tag/v0.6.0)** |
+
+## 02 / В разработке и исследовании
+
+| Проект | Направление | Статус |
+|---|---|---|
+| **[PROJECT CONTROL](cases/project-control.md)** | Внутренняя система управления мероприятиями | Разработка · приватный репозиторий |
+| **[SatGeoTracker](cases/satgeotracker.md)** | 3D-глобус, SGP4, прогноз пролётов и данные спутников | Исследовательский прототип · [код](https://github.com/CactusDex/SatGeoTracker) |
+
+## 03 / Завершённый опыт
+
+| Проект | Направление | Статус |
+|---|---|---|
+| **[DSharffVPN](cases/dsharff.md)** | Сетевой сервис, управление доступом, серверная инфраструктура | Ранее работал · закрыт |
+
+## Компетенции и сотрудничество
+
+- **[Услуги и направления разработки](SERVICES.md)** — коммерческие сайты, веб-приложения, автоматизация, API, desktop и сопровождение.
+- **[Технологии](TECHNOLOGIES.md)** — стек по направлениям и границы подтверждённого опыта.
+- **[Конфиденциальность](DISCLOSURE.md)** — правила публикации кейсов без исходного кода заказчиков.
+
+### Как устроены кейсы
+
+Для каждого продукта указаны назначение, реализованные или подтверждённые функции, архитектурные решения, моя роль, состояние продукта и публичные ссылки. **Планы и исследовательские функции не выдаются за внедрённые.**
+
+---
+
+[Профиль CactusDex](https://github.com/CactusDex) · [English version](README.en.md)
