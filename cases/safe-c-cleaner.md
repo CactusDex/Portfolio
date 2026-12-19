@@ -1,11 +1,27 @@
-# Safe C: Cleaner
+# Safe C: Cleaner / Windows-утилита
 
-Windows 10/11 storage analysis and controlled cleanup utility. Separates inspection from deletion, includes developer storage analysis and update management.
+**Статус:** публичный релиз **v0.6.0**  
+**[Исходный код](https://github.com/CactusDex/Safe-C-Cleaner)** · **[Скачать релиз](https://github.com/CactusDex/Safe-C-Cleaner/releases/tag/v0.6.0)**
 
-Утилита анализа диска и контролируемой очистки Windows. Анализ отделён от удаления; предусмотрена работа с кэшами разработчика.
+## Задача
 
-**Stack:** C#, .NET 10, WinUI 3, Inno Setup.
+Предоставить контролируемые средства анализа занятого пространства системного диска и выборочной очистки временных данных Windows без опасного автоматического удаления найденных файлов.
 
-**Status:** Public release v0.6.0.
+## Возможности
 
-[Repository](https://github.com/CactusDex/Safe-C-Cleaner) · [Release](https://github.com/CactusDex/Safe-C-Cleaner/releases/tag/v0.6.0)
+- обзор состояния диска и анализ крупных файлов и каталогов;
+- выборочная очистка поддерживаемых временных данных;
+- анализ developer-хранилищ (включая Docker, WSL и кэши инструментов разработки);
+- история операций и отчёты;
+- проверка версий и управление обновлением;
+- ограничение привилегированных действий и подтверждения перед системными операциями.
+
+## Технические решения
+
+**C#, .NET 10, WinUI 3, Windows 10/11, Inno Setup.** Разделение анализа и удаления, ограниченные операции очистки, вспомогательные привилегированные действия через UAC, отдельный сборочный процесс.
+
+## Мой вклад и результат
+
+Разработка и сопровождение Windows-приложения и релизного процесса. Версия v0.6.0 опубликована с установщиком. Подробные технические ограничения и документация доступны в основном репозитории.
+
+[Проект](https://github.com/CactusDex/Safe-C-Cleaner) · [Релиз](https://github.com/CactusDex/Safe-C-Cleaner/releases/tag/v0.6.0) · [Все кейсы](../README.md)
