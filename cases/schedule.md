@@ -1,7 +1,9 @@
-# Schedule Display
+# SKP Schedule / Расписание СКП
 
-Educational timetable display and tabular data processing prototype.
+Operational electronic college timetable display system, with tabular data processing and schedule updates.
 
-Прототип электронного стенда расписания с обработкой табличных данных и обновлением отображаемой информации.
+Действующая система электронного расписания колледжа с обработкой табличных данных и обновлением отображаемой информации.
 
-**Status:** Previous prototype; exact stack requires verification. No source published here.
+**Status / Статус:** Operational / Работает.
+
+Source code is not published here. / Исходный код не публикуется.
