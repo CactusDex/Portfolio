@@ -1,21 +1,19 @@
-# Технологии и инженерные практики
+# Технологии и практики
 
-[К портфолио](README.md)
+[Портфолио](README.md)
 
-| Направление | Технологии | Примеры применения |
+| Направление | Инструменты | Проекты |
 |---|---|---|
-| Веб-интерфейсы | TypeScript, JavaScript, React, Next.js, Vite | PROJECT EVENT AGENCY, SatGeoTracker |
-| Серверные приложения | Node.js, Python, FastAPI, REST API | SKP Schedule, SatGeoTracker, веб-проекты |
-| Данные | PostgreSQL, Prisma, обработка Excel | PROJECT, PROJECT CONTROL, SKP Schedule |
+| Frontend | TypeScript, JavaScript, React, Next.js, Vite | PROJECT EVENT AGENCY, SatGeoTracker |
+| Backend | Node.js, Python, FastAPI, REST API | SKP Schedule, SatGeoTracker |
+| Данные | PostgreSQL, Prisma, обработка Excel | PROJECT CONTROL, SKP Schedule |
 | Windows | C#, .NET 10, WinUI 3, Inno Setup | Safe C: Cleaner |
-| 3D и вычисления | CesiumJS, satellite.js, SGP4 | SatGeoTracker |
-| Инфраструктура | Ubuntu/Linux, Nginx, HTTPS, systemd | Развёртывание веб-продуктов |
-| Разработка и выпуск | Git, GitHub, PR, GitHub Actions, QA, CI/CD | Проверки и релизы |
+| Визуализация | CesiumJS, satellite.js, SGP4 | SatGeoTracker |
+| Инфраструктура | Linux, Nginx, HTTPS, systemd | PROJECT EVENT AGENCY |
+| Инженерия | Git, pull requests, GitHub Actions, CI/CD, QA | Разработка и релизы |
 
-## Подход к разработке
+## Подход к работе
 
-Требования → архитектура → реализация → тестирование → ревью → выпуск и сопровождение. AI-инструменты используются в рамках контролируемого процесса с проверкой результатов.
-
-Стек приведён по опыту работы над проектами, а не как заявление об одинаковом уровне владения каждым инструментом.
+Требования, архитектура, декомпозиция, реализация, ревью, автоматизированные и ручные проверки, публикация версий. AI-инструменты использую для ускорения инженерных задач.
 
 [Кейсы](README.md)
