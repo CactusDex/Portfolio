@@ -10,7 +10,7 @@
 | [PROJECT CONTROL](cases/project-control.md) | Internal systems / Административные системы |
 | [Safe C: Cleaner](cases/safe-c-cleaner.md) | Windows desktop |
 | [SatGeoTracker](cases/satgeotracker.md) | Scientific visualization / Визуализация |
-| [DSharff](cases/dsharff.md) | Historical network development / Сетевые сервисы |
+| [DSharffVPN](cases/dsharff.md) | Discontinued VPN service / Закрытый VPN-сервис |
 | [Schedule Display](cases/schedule.md) | Educational automation / Автоматизация |
 
 [Services / Услуги](SERVICES.md) · [Technologies / Технологии](TECHNOLOGIES.md) · [Confidentiality](DISCLOSURE.md)
