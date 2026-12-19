@@ -11,7 +11,7 @@ Selected commercial, research and independent software projects. Private source 
 | [Safe C: Cleaner](cases/safe-c-cleaner.md) | Windows desktop |
 | [SatGeoTracker](cases/satgeotracker.md) | Scientific visualization / Визуализация |
 | [DSharffVPN](cases/dsharff.md) | Discontinued VPN service / Закрытый VPN-сервис |
-| [Schedule Display](cases/schedule.md) | Educational automation / Автоматизация |
+| [SKP Schedule](cases/schedule.md) | Operational timetable system / Действующая система расписания |
 
 [Services / Услуги](SERVICES.md) · [Technologies / Технологии](TECHNOLOGIES.md) · [Confidentiality](DISCLOSURE.md)
 
