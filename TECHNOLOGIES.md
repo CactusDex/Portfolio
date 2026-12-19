@@ -1,14 +1,21 @@
-# Technology overview / Технологии
+# Технологии и инженерные практики
 
-| Area | Tools |
-|---|---|
-| Frontend | React, Next.js, TypeScript, JavaScript, Vite |
-| Backend | Node.js, Python, FastAPI, REST APIs |
-| Data | PostgreSQL, Prisma |
-| Desktop | C#, .NET, WinUI 3, Inno Setup |
-| Visualization | CesiumJS, SGP4 |
-| Infrastructure | Linux, Ubuntu, Nginx, Git, GitHub Actions, CI/CD |
+[К портфолио](README.md)
 
-Practical project exposure, not a claim of expert mastery of every technology.
+| Направление | Технологии | Примеры применения |
+|---|---|---|
+| Веб-интерфейсы | TypeScript, JavaScript, React, Next.js, Vite | PROJECT EVENT AGENCY, SatGeoTracker |
+| Серверные приложения | Node.js, Python, FastAPI, REST API | SKP Schedule, SatGeoTracker, веб-проекты |
+| Данные | PostgreSQL, Prisma, обработка Excel | PROJECT, PROJECT CONTROL, SKP Schedule |
+| Windows | C#, .NET 10, WinUI 3, Inno Setup | Safe C: Cleaner |
+| 3D и вычисления | CesiumJS, satellite.js, SGP4 | SatGeoTracker |
+| Инфраструктура | Ubuntu/Linux, Nginx, HTTPS, systemd | Развёртывание веб-продуктов |
+| Разработка и выпуск | Git, GitHub, PR, GitHub Actions, QA, CI/CD | Проверки и релизы |
 
-Практический опыт применения в проектах, а не заявление об экспертном владении каждым инструментом.
+## Подход к разработке
+
+Требования → архитектура → реализация → тестирование → ревью → выпуск и сопровождение. AI-инструменты используются в рамках контролируемого процесса с проверкой результатов.
+
+Стек приведён по опыту работы над проектами, а не как заявление об одинаковом уровне владения каждым инструментом.
+
+[Кейсы](README.md)
