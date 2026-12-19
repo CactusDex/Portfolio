@@ -1,9 +1,9 @@
-# DSharff
+# DSharffVPN
 
-Historical network service development: access management, API design and operational tooling.
+Previously operational VPN service, now discontinued. The project represents historical experience in network services, access management and backend development.
 
-Архивный проект сетевого сервиса: управление доступом, проектирование API и эксплуатационные инструменты.
+Ранее действовавший VPN-сервис. Проект закрыт, обслуживание пользователей прекращено. Представлен как опыт разработки сетевых сервисов, управления доступом и серверной части.
 
-**Technology areas:** Python, backend APIs, Linux, containers and databases. Historical stack not independently verified.
+**Status / Статус:** Discontinued / Закрыт.
 
-**Status:** Historical development; no source published here.
+Source code is not published here. / Исходный код не публикуется.
