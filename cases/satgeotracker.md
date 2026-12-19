@@ -1,11 +1,30 @@
-# SatGeoTracker
+# SatGeoTracker / Спутники, орбиты и 3D
 
-Interactive satellite visualization, orbital calculations and pass prediction using public orbital data.
+**Статус:** исследовательский прототип  
+**[Репозиторий](https://github.com/CactusDex/SatGeoTracker)**
 
-Интерактивная 3D-визуализация спутников, расчёт орбит и прогнозирование пролётов.
+## Задача
 
-**Stack:** React 19, TypeScript, Vite, CesiumJS, satellite.js / SGP4, Python, FastAPI.
+Визуализировать объекты на околоземной орбите, рассчитывать их положение по опубликованным элементам орбит, показывать траектории и прогнозировать пролёты для наземного наблюдателя.
 
-**Status:** Research prototype; README documents v0.9.1. Production build and independent numerical validation are not fully confirmed.
+## Реализованные направления
 
-[Repository](https://github.com/CactusDex/SatGeoTracker)
+- трёхмерный глобус на CesiumJS;
+- поиск и фильтрация спутников, отображение орбит;
+- расчёт положения по орбитальным элементам и модели SGP4;
+- наземный наблюдатель и оценка пролётов;
+- интеграция каталога спутниковых радиоданных.
+
+## Стек
+
+**React 19, TypeScript, Vite, CesiumJS, satellite.js, Python, FastAPI.** Источники: CelesTrak и SatNOGS DB.
+
+## Инженерные ограничения
+
+Положение рассчитывается по орбитальным элементам, а не поступает как телеметрия со спутника. В README проекта отмечены вопросы к подтверждению production-сборки и независимой численной проверке. Поэтому проект не представлен как завершённый промышленный сервис.
+
+## Результат
+
+Доступный для изучения исходный код и рабочая исследовательская база для визуализации спутниковых данных.
+
+[Исходники](https://github.com/CactusDex/SatGeoTracker) · [Все кейсы](../README.md)
